@@ -117,6 +117,10 @@ http://127.0.0.1:8000
 
 ![Borrowing Log](screenshots/borrow.png)
 
+### 4. View Book and Borrowing History
+
+![View Book](screenshots/viewbook.png)
+
 ## Live Demonstration
 
 The project demonstration includes:
